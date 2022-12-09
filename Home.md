@@ -1,1 +1,1 @@
-Welcome to the fix-the-flow-wireflow wiki! Bekijk hier mijn wiki
+Welkom bij mijn wiki! Bekijk [hier](https://github.com/Demivdm/fix-the-flow-wireflow/wiki/Schetsen%F0%9F%93%82) mijn schetsen of [hier](https://github.com/Demivdm/fix-the-flow-wireflow#readme) mijn Readme
